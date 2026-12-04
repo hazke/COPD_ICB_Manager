@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-colors="standard" data-text="standard">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Respiratory health · manager view</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="top"><div class="bar">
+    <div class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="var(--brand)"/><path d="M8 24c4 0 4-8 8-8s4 8 8 8 4-8 8-8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+      <span><strong>Respiratory health</strong><small>Manager view · COPD and asthma · England</small></span>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <button data-tab="area" aria-current="page">Area explorer</button>
+      <button data-tab="explore">GP explorer</button>
+      <button data-tab="adm">Admissions and asthma</button>
+      <button data-tab="defs">Definitions and data notes</button>
+    </nav>
+    <button class="btn" id="btn-settings" aria-label="Colours and text size"><span aria-hidden="true">Aa</span> Display</button>
+  </div></header>
+
+  <main id="main"></main>
+  <div id="tip" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="dlg-settings" aria-labelledby="set-h">
+    <div class="dlg-h"><h2 id="set-h">Colours and text size</h2><button class="x" data-close aria-label="Close">×</button></div>
+    <div class="dlg-b">
+      <fieldset><legend>Colours</legend>
+        <label class="opt"><input type="radio" name="colors" value="standard"> Standard</label>
+        <label class="opt"><input type="radio" name="colors" value="green-weak"> Green weak <small>red-green safe colours, region shapes</small></label>
+        <label class="opt"><input type="radio" name="colors" value="red-weak"> Red weak <small>red-green safe colours, region shapes</small></label>
+        <label class="opt"><input type="radio" name="colors" value="blue-yellow"> Blue-yellow <small>avoids blue-yellow pairs, region shapes</small></label>
+        <label class="opt"><input type="radio" name="colors" value="grayscale"> Grayscale <small>shades and shapes only</small></label>
+      </fieldset>
+      <fieldset><legend>Text size</legend>
+        <label class="opt"><input type="radio" name="text" value="standard"> Standard</label>
+        <label class="opt"><input type="radio" name="text" value="large"> Larger</label>
+      </fieldset>
+      <p class="fine">Colour is never the only cue: values are labelled, flags use symbols and words, and regions get shapes outside Standard mode.</p>
+    </div>
+  </dialog>
+
+  <!-- MVC + Observer modules (order: Data -> Utils -> Model -> Views -> Controller -> Main) -->
+  <script src="js/data/manager-dataset.js"></script>
+  <script src="js/data/measure-config.js"></script>
+  <script src="js/utils/helpers.js"></script>
+  <script src="js/model/manager-store.js"></script>
+  <script src="js/views/area-view.js"></script>
+  <script src="js/views/explore-view.js"></script>
+  <script src="js/views/admissions-view.js"></script>
+  <script src="js/views/definitions-view.js"></script>
+  <script src="js/controllers/app-controller.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

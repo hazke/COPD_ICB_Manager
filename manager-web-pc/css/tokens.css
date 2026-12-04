@@ -1,0 +1,89 @@
+/* Design tokens and colour-vision palettes for Manager View */
+:root {
+  --paper: #ffffff;
+  --wash: #eef3f2;
+  --wash-2: #e1eae8;
+  --ink: #17262e;
+  --ink-2: #4f5f66;
+  --line: #d3dcda;
+  --brand: #0e5e6f;
+  --brand-wash: #dcecef;
+  --accent: #0e5e6f;
+  --focus: #1f5fd0;
+  --na: #e7e7e7;
+  --muted-dot: #b9c3c6;
+  --seq-1: #e4f1f2;
+  --seq-2: #a8d3d8;
+  --seq-3: #5ea8b3;
+  --seq-4: #1f7a8a;
+  --seq-5: #0b4652;
+  --cat-1: #257de0;
+  --cat-2: #f47230;
+  --cat-3: #00b894;
+  --cat-4: #f2a600;
+  --cat-5: #ee7fac;
+  --cat-6: #008a17;
+  --cat-7: #6a4ce2;
+  --r-s: 6px;
+  --r-m: 10px;
+  font-size: 15px;
+}
+
+html[data-colors="green-weak"],
+html[data-colors="red-weak"] {
+  --seq-1: #e6eef8;
+  --seq-2: #b2cbe8;
+  --seq-3: #6b9fd3;
+  --seq-4: #2d68b0;
+  --seq-5: #13346a;
+  --accent: #13346a;
+  --cat-1: #0072b2;
+  --cat-2: #e69f00;
+  --cat-3: #56b4e9;
+  --cat-4: #b8a000;
+  --cat-5: #cc79a7;
+  --cat-6: #d55e00;
+  --cat-7: #000000;
+}
+
+html[data-colors="blue-yellow"] {
+  --seq-1: #f6e6ea;
+  --seq-2: #e3aebb;
+  --seq-3: #c86a83;
+  --seq-4: #9a3554;
+  --seq-5: #5c1430;
+  --accent: #5c1430;
+  --brand: #0b4f5e;
+  --cat-1: #b2182b;
+  --cat-2: #2166ac;
+  --cat-3: #000000;
+  --cat-4: #d6604d;
+  --cat-5: #8e6bb0;
+  --cat-6: #4dac26;
+  --cat-7: #7f7f7f;
+}
+
+html[data-colors="grayscale"] {
+  --seq-1: #f0f0f0;
+  --seq-2: #c8c8c8;
+  --seq-3: #969696;
+  --seq-4: #5e5e5e;
+  --seq-5: #232323;
+  --accent: #000000;
+  --brand: #2b2b2b;
+  --brand-wash: #e6e6e6;
+  --wash: #f2f2f2;
+  --wash-2: #e4e4e4;
+  --focus: #000000;
+  --cat-1: #111111;
+  --cat-2: #444444;
+  --cat-3: #666666;
+  --cat-4: #888888;
+  --cat-5: #aaaaaa;
+  --cat-6: #333333;
+  --cat-7: #777777;
+}
+
+html[data-text="large"] {
+  font-size: 17.5px;
+}
